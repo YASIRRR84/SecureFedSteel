@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the authors and the versioned archive when available."
+title: "SecureFedSteel: Poisoning-Resilient and Uncertainty-Aware Federated Learning for Steel Mechanical Property Prediction"
+type: software
+authors:
+  - given-names: Mary Posonia
+    family-names: A
+  - given-names: Ignisha Rajathi
+    family-names: G
+  - given-names: Abarna
+    family-names: S
+  - given-names: Ramesh
+    family-names: P
+  - given-names: Yasir Abdullah
+    family-names: R
+  - given-names: Barakkath Nisha
+    family-names: U
+repository-code: "https://github.com/YASIRRR84/SecureFedSteel"
