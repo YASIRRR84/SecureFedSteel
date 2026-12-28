@@ -1,0 +1,32 @@
+{
+  "original_batch": "results\\securefedsteel_steelbench\\batch_20261121_142414",
+  "configuration_A": "steelbench_federated\\batch_20261121_125934",
+  "configuration_B": "steelbench_federated\\configuration_B_balanced_20261121_130529",
+  "seeds": [
+    11,
+    21,
+    42,
+    52,
+    62
+  ],
+  "attack_scales": [
+    5.0,
+    10.0
+  ],
+  "attacks": [
+    "sign_flip",
+    "model_replacement",
+    "gaussian_noise"
+  ],
+  "malicious_counts": [
+    1,
+    2
+  ],
+  "quick": false,
+  "alpha": 0.1,
+  "min_pseudo_cal": 20,
+  "scenario_count": 130,
+  "methodology": "Selection on grade-disjoint validation tripartition; recalibrated using calibration only; final test labels for reporting only",
+  "privacy_warning": "Pooled train-only normalization; not fully private FL",
+  "coverage_warning": "Finite-sample marginal coverage assumes calibration/test exchangeability; no subgroup guarantee"
+}

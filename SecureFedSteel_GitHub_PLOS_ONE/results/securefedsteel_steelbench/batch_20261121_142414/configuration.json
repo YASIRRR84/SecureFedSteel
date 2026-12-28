@@ -1,0 +1,60 @@
+{
+  "quick": false,
+  "a_batch": null,
+  "b_batch": null,
+  "rounds": 20,
+  "local_epochs": 5,
+  "lr": 0.003,
+  "attack_start": 6,
+  "attack_scales": [
+    5.0,
+    10.0
+  ],
+  "seeds": [
+    11,
+    21,
+    42,
+    52,
+    62
+  ],
+  "malicious_counts": [
+    1,
+    2
+  ],
+  "malicious_policy": "last",
+  "alpha": 0.1,
+  "clip_multiplier": 2.0,
+  "lambda_distance": 0.8,
+  "lambda_temporal": 0.4,
+  "min_reliability": 0.1,
+  "max_client_weight": 0.4,
+  "max_distance_score": 10.0,
+  "max_temporal_score": 2.0,
+  "server_lr": 1.0,
+  "out_dir": "results\\securefedsteel_steelbench",
+  "A_path": "steelbench_federated\\batch_20261121_125934",
+  "B_path": "steelbench_federated\\configuration_B_balanced_20261121_130529",
+  "features": [
+    "numeric__C",
+    "numeric__Mn",
+    "numeric__Cr",
+    "numeric__Mo",
+    "numeric__Ni",
+    "numeric__Si",
+    "numeric__V",
+    "numeric__Cu",
+    "numeric__Al",
+    "numeric__austenitize_T",
+    "numeric__temper_T",
+    "categorical__quench_medium_MISSING",
+    "categorical__quench_medium_air",
+    "categorical__quench_medium_oil",
+    "categorical__quench_medium_water"
+  ],
+  "train_target_mean": 654.5130434782609,
+  "train_target_std": 189.57741098929458,
+  "normalization": "Precomputed pooled training-only normalization: NOT private",
+  "client_status": "Simulated, not industrial plants",
+  "test_usage": "Final evaluation only; no test-driven model selection",
+  "model_method": "Reuse aggregator from securefedsteel_proposed.py"
+}

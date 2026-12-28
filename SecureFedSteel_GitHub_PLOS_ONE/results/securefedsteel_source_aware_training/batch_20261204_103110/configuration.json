@@ -1,0 +1,41 @@
+{
+  "quick": false,
+  "batch": null,
+  "rounds": 20,
+  "local_epochs": 5,
+  "lr": 0.003,
+  "attack_start": 6,
+  "seeds": [
+    11,
+    21,
+    42,
+    52,
+    62
+  ],
+  "attack_scales": [
+    5.0,
+    10.0
+  ],
+  "malicious_counts": [
+    1,
+    2
+  ],
+  "alpha": 0.1,
+  "min_source_cal": 20,
+  "min_source_grades": 2,
+  "clip_multiplier": 2.0,
+  "lambda_distance": 0.8,
+  "lambda_temporal": 0.4,
+  "min_reliability": 0.1,
+  "max_client_weight": 0.4,
+  "max_distance_score": 10.0,
+  "max_temporal_score": 2.0,
+  "server_lr": 1.0,
+  "out_root": "results\\securefedsteel_source_aware_training",
+  "prepared_batch": "steelbench_source_aware\\batch_20261203_124908",
+  "new_split": "Exploratory source-aware split, not old holdout",
+  "privacy": "Pooled training-only normalization; not private end-to-end FL",
+  "test_usage": "Report only; no model/interval tuning with test labels",
+  "source_fallback": "Global if calibration <20 records or <2 grades",
+  "historical_warning": "NIMS overlap candidates; do not call independent external validation"
+}

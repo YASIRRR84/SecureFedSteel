@@ -1,0 +1,31 @@
+Figure(s)	File	Rows
+4	results/automated_poisoning/batch_20261120_130101/all_rounds.csv	2000
+4	results/automated_poisoning/batch_20261120_130101/defense_comparison.csv	25
+4	results/automated_poisoning/batch_20261120_130101/final_results.csv	100
+4	results/automated_poisoning/batch_20261120_130101/statistical_summary.csv	20
+5	results/securefedsteel_proposed/batch_20261121_095251/final_results.csv	150
+5	results/securefedsteel_proposed/batch_20261121_095251/statistical_summary.csv	30
+5	results/securefedsteel_proposed/batch_20261121_095251/validation_rounds.csv	3000
+6	results/securefedsteel_ablation/batch_20261121_101007/final_results.csv	400
+6	results/securefedsteel_ablation/batch_20261121_101007/paired_comparison.csv	50
+6	results/securefedsteel_ablation/batch_20261121_101007/statistical_summary.csv	80
+6	results/securefedsteel_ablation/batch_20261121_101007/validation_rounds.csv	8000
+7	results/securefedsteel_multiattack/batch_20261121_104102/final_results.csv	380
+7	results/securefedsteel_multiattack/batch_20261121_104102/paired_comparison.csv	90
+7	results/securefedsteel_multiattack/batch_20261121_104102/statistical_summary.csv	76
+7	results/securefedsteel_multiattack/batch_20261121_104102/validation_rounds.csv	7600
+8 and Table 5	results/securefedsteel_steelbench/batch_20261121_142414/final_results.csv	520
+8 and Table 5	results/securefedsteel_steelbench/batch_20261121_142414/paired_comparison.csv	120
+8 and Table 5	results/securefedsteel_steelbench/batch_20261121_142414/statistical_summary.csv	104
+8 and Table 5	results/securefedsteel_steelbench/batch_20261121_142414/validation_rounds.csv	10400
+9-10	results/securefedsteel_calibration_optimization/batch_20261203_111625/paired_comparison.csv	130
+9-10	results/securefedsteel_calibration_optimization/batch_20261203_111625/scenario_metrics.csv	260
+9-10	results/securefedsteel_calibration_optimization/batch_20261203_111625/statistical_summary.csv	52
+9-10	results/securefedsteel_calibration_optimization/batch_20261203_111625/subgroup_coverage.csv	1950
+9-10	results/securefedsteel_calibration_optimization/batch_20261203_111625/validation_selection.csv	910
+11-13	results/securefedsteel_source_aware_training/batch_20261204_103110/paired_calibration.csv	260
+11-13	results/securefedsteel_source_aware_training/batch_20261204_103110/scenario_metrics.csv	780
+11-13	results/securefedsteel_source_aware_training/batch_20261204_103110/source_calibration_availability.csv	1040
+11-13	results/securefedsteel_source_aware_training/batch_20261204_103110/statistical_summary.csv	156
+11-13	results/securefedsteel_source_aware_training/batch_20261204_103110/subgroup_coverage.csv	14040
+11-13	results/securefedsteel_source_aware_training/batch_20261204_103110/validation_rounds.csv	5200
